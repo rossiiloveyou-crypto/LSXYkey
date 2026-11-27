@@ -1,0 +1,302 @@
+﻿{
+    "pack":  "D:\\蓝色星源\\蓝色星原简体汉化",
+    "checked_at":  "2026-11-27T10:17:30.8844450+08:00",
+    "total":  29,
+    "ok_count":  29,
+    "bad_count":  0,
+    "extra_files":  [
+
+                    ],
+    "rows":  [
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  ".res/raw_base_package/BundleFiles/z5xzl3cg6ao0ilpbzykexg.r",
+                     "expected_size":  133622104,
+                     "actual_size":  133622104,
+                     "expected_sha256":  "71716a383a9e629fb67ff237fdf4e85640799bacfe5e49b51303eb009faf8e47",
+                     "actual_sha256":  "71716a383a9e629fb67ff237fdf4e85640799bacfe5e49b51303eb009faf8e47",
+                     "source_sha256":  "99b8129d49586d26745630a76423609123ddcb1a7aad3e0a971886b13336a878",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  ".res/raw_streaming_package/BundleFiles/fcl0wxz2z6hoffogv4xgzw.r",
+                     "expected_size":  28840170,
+                     "actual_size":  28840170,
+                     "expected_sha256":  "756df348092dd4669a51e1422d0a6c2caa09eda968a33d48e20599ee254a2c66",
+                     "actual_sha256":  "756df348092dd4669a51e1422d0a6c2caa09eda968a33d48e20599ee254a2c66",
+                     "source_sha256":  "296c11b437e5817ae5144ecd6096e5884f4cf9c35b630a01aa9c33024839d599",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "resources.assets",
+                     "expected_size":  48578276,
+                     "actual_size":  48578276,
+                     "expected_sha256":  "4184dc249acb4af706a78ef3ad365ca04407e2197bd3de801c8fc7c281648228",
+                     "actual_sha256":  "4184dc249acb4af706a78ef3ad365ca04407e2197bd3de801c8fc7c281648228",
+                     "source_sha256":  "df93ce7192d6a46b33350204349e66a45e410124e3057224ad1a17e6f24b115b",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/xlpsyuxnoz1cjmawi1wcxa.r",
+                     "expected_size":  4517899,
+                     "actual_size":  4517899,
+                     "expected_sha256":  "4e7d11aa325aeb7566600b8e98bf22a4ddbafcb3310bafed1a9e50cf406184a5",
+                     "actual_sha256":  "4e7d11aa325aeb7566600b8e98bf22a4ddbafcb3310bafed1a9e50cf406184a5",
+                     "source_sha256":  "0ce4b085050646728af0fd9cb42e1a01bc288cc1cb44d167095ada9f6ab284fb",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/e5e4oijae8zliat91bgbw.r",
+                     "expected_size":  4517927,
+                     "actual_size":  4517927,
+                     "expected_sha256":  "8092a24f6a32194e80a9c063984efd6c39fa7898f9b7f984450ab01de3625c3f",
+                     "actual_sha256":  "8092a24f6a32194e80a9c063984efd6c39fa7898f9b7f984450ab01de3625c3f",
+                     "source_sha256":  "8b065f591f03318158900fead2c67e1cf46653b555c373c5ee256329a068454a",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/awcxxitzquckttvmx0c5q.r",
+                     "expected_size":  4550495,
+                     "actual_size":  4550495,
+                     "expected_sha256":  "ad66779022dbe55bc0bcefc612cbbf64d682a869b71ac7b84d908dff5caf52ad",
+                     "actual_sha256":  "ad66779022dbe55bc0bcefc612cbbf64d682a869b71ac7b84d908dff5caf52ad",
+                     "source_sha256":  "2f191ae713e3b6193e757597f39158ae57950a1a975343da1f101c974c345a32",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/hqqoy0ojvzpggukcf5m85w.r",
+                     "expected_size":  5109385,
+                     "actual_size":  5109385,
+                     "expected_sha256":  "a142dc9d21cb999720d04ce4684b3a6933231a10422595ebf91f462db8d13a01",
+                     "actual_sha256":  "a142dc9d21cb999720d04ce4684b3a6933231a10422595ebf91f462db8d13a01",
+                     "source_sha256":  "a584d52f66f66a32dc2a2e9bfd7a119eed10290fc79795b6730896a5440d2a7f",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/rpgxilrqhjgj9am5g799fa.r",
+                     "expected_size":  11695789,
+                     "actual_size":  11695789,
+                     "expected_sha256":  "c97b76ae9041ff92f4cb313854e1cb92557a4447ca1ff74d94f5361171f1bc6d",
+                     "actual_sha256":  "c97b76ae9041ff92f4cb313854e1cb92557a4447ca1ff74d94f5361171f1bc6d",
+                     "source_sha256":  "56e681055ee745d10dbe9cecbc76a308eb4556e8ece328fc61d5cabc86b344bf",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  ".res/default_package/BundleFiles/yr49bxop0f3reujfsmyfca.r",
+                     "expected_size":  4993892,
+                     "actual_size":  4993892,
+                     "expected_sha256":  "b5370a3923e57a32a44e971c794b449388ae9c26540f292aac61b521e174c403",
+                     "actual_sha256":  "b5370a3923e57a32a44e971c794b449388ae9c26540f292aac61b521e174c403",
+                     "source_sha256":  "701f04842f5156da177bd4946a1cf9b7c055f2a614003c2c13c8567fa14e0fc3",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/tqells6pca8ieju9qlbuw.r",
+                     "expected_size":  4994161,
+                     "actual_size":  4994161,
+                     "expected_sha256":  "8a951720347c7d8aadb109e56543d4e9c1232f4ccb11978c769b40a1be9b27f4",
+                     "actual_sha256":  "8a951720347c7d8aadb109e56543d4e9c1232f4ccb11978c769b40a1be9b27f4",
+                     "source_sha256":  "673cb783c35a8e1634cbd9c2c357c044b68eed96d5fb083590234f2ee8ea817d",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_game",
+                     "relative_path":  "StreamingAssets/.res/static_package/6pq4a7hlp7zidu91dvvww.r",
+                     "expected_size":  58707878,
+                     "actual_size":  58707878,
+                     "expected_sha256":  "e186cb46f669fe19bf29dd30ecd21e4ce91bc527497368b7c7211659f16d4984",
+                     "actual_sha256":  "e186cb46f669fe19bf29dd30ecd21e4ce91bc527497368b7c7211659f16d4984",
+                     "source_sha256":  "c7c80b98b263f161583a2ab52a5b7039636acbabcac8c365f9f37224d11bc4b3",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  ".res/raw_streaming_package/BundleFiles/3iffxeedh2grvnbn2iag.r",
+                     "expected_size":  37322073,
+                     "actual_size":  37322073,
+                     "expected_sha256":  "620cb1c8dfa18da467cc155577f8d03df0ca3a3617e2de8af4fe3ee7d2a94c7f",
+                     "actual_sha256":  "620cb1c8dfa18da467cc155577f8d03df0ca3a3617e2de8af4fe3ee7d2a94c7f",
+                     "source_sha256":  "6dddb2c510e5bcd48eaa8fae3e611a11d8e0370bda5bed0138863aa3b5950249",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  ".res/raw_base_package/BundleFiles/v0k2cafcxjxawklow6skg.r",
+                     "expected_size":  138942949,
+                     "actual_size":  138942949,
+                     "expected_sha256":  "ae50e943e04056132880f116fa6acf872fbc79e6244f153fa85634d7f5d7546d",
+                     "actual_sha256":  "ae50e943e04056132880f116fa6acf872fbc79e6244f153fa85634d7f5d7546d",
+                     "source_sha256":  "6863dc6776a7d99979b6235355ed0d75d064430d54e5a49d5bfe48626f56c17c",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  ".res/default_package/BundleFiles/owmxh3bjdhcwjoabqv67q.r",
+                     "expected_size":  5045108,
+                     "actual_size":  5045108,
+                     "expected_sha256":  "6cd399da9632f3518652c176b214de8d8209a377f76b807008f3a78b78359e25",
+                     "actual_sha256":  "6cd399da9632f3518652c176b214de8d8209a377f76b807008f3a78b78359e25",
+                     "source_sha256":  "1b4ad9b6f7226bbe2eee8aaac0105d1d31a7ce8bc716d2413ca56210b6f6dce1",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/a66pm5ie1rrjguuzlsyq.r",
+                     "expected_size":  3114015,
+                     "actual_size":  3114015,
+                     "expected_sha256":  "0b9e1170f8aa432dc4fd12d2df4c6ce93ab94956badd919343542c7a9faacdfc",
+                     "actual_sha256":  "0b9e1170f8aa432dc4fd12d2df4c6ce93ab94956badd919343542c7a9faacdfc",
+                     "source_sha256":  "63e71f27e39018a52e8f83d3fc838bfd50a26cf188fc5756ca94186320a082c5",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/p4hifvtlpthiunufa1lslg.r",
+                     "expected_size":  6612549,
+                     "actual_size":  6612549,
+                     "expected_sha256":  "e68c5a89e2e7f7f15d9af221efcbdd180c3ab0286d7530a70b2e4a17154bb111",
+                     "actual_sha256":  "e68c5a89e2e7f7f15d9af221efcbdd180c3ab0286d7530a70b2e4a17154bb111",
+                     "source_sha256":  "bb44cf4e14ef3ce09d8fb18ccfbfdbea5ad75b0b60a8c24de5e23fdbb5f9cb23",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  "StreamingAssets/.res/default_package/db0aboccfhk0ruhzeueydq.r",
+                     "expected_size":  6676697,
+                     "actual_size":  6676697,
+                     "expected_sha256":  "3c41ba87a94b8af3672ce3d97a0281758b8c737d07f69ee701c2445125e2d653",
+                     "actual_sha256":  "3c41ba87a94b8af3672ce3d97a0281758b8c737d07f69ee701c2445125e2d653",
+                     "source_sha256":  "1bb0f14fc00d5a851fb4fb8d5bc9e35b82cfb35f98e95b6d303fd8d33cef2c3a",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  "StreamingAssets/.res/static_package/nkewfips4anrz2bqfjhpg.r",
+                     "expected_size":  65740185,
+                     "actual_size":  65740185,
+                     "expected_sha256":  "0ee7a720a92c3ca9924c128c63beaa83b5bd338a6ce50689e3e6a1bb1603e8f9",
+                     "actual_sha256":  "0ee7a720a92c3ca9924c128c63beaa83b5bd338a6ce50689e3e6a1bb1603e8f9",
+                     "source_sha256":  "79a32c4e5c9af03e74745e068f1348d5506795c2a3b7ae88eaa7b69cc34daeda",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_game",
+                     "relative_path":  "resources.assets",
+                     "expected_size":  14235376,
+                     "actual_size":  14235376,
+                     "expected_sha256":  "5c1af532a79dbae32a297418c0782447960142e8c95d28bbfb099b5301206b25",
+                     "actual_sha256":  "5c1af532a79dbae32a297418c0782447960142e8c95d28bbfb099b5301206b25",
+                     "source_sha256":  "f96fc1afe1675cdabd3c3d54008b539e89e3e65399511aa23cfc864b91c74d9f",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_launcher",
+                     "relative_path":  "resources/app.asar",
+                     "expected_size":  71397348,
+                     "actual_size":  71397348,
+                     "expected_sha256":  "4e4cf6c92463734bc33c617a0434e1031ac2c4e504862156caae4027c92a5042",
+                     "actual_sha256":  "4e4cf6c92463734bc33c617a0434e1031ac2c4e504862156caae4027c92a5042",
+                     "source_sha256":  "4f013026736f6afa819a37f299caa9577140e88254ef4097b4d4589fa47f0818",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_launcher",
+                     "relative_path":  "resources/app.asar",
+                     "expected_size":  29481035,
+                     "actual_size":  29481035,
+                     "expected_sha256":  "42a6240ba33f793c247fb44cd5fdf211670a9256c09513366155277912393a47",
+                     "actual_sha256":  "42a6240ba33f793c247fb44cd5fdf211670a9256c09513366155277912393a47",
+                     "source_sha256":  "30b1d20cf58649f553fa4cf3b006f26a847958fd2cf2a005b410baf178d3eafa",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_deblur",
+                     "relative_path":  ".res/default_package/BundleFiles/vcnqp22wy61m2n1z1kyxrg.r",
+                     "expected_size":  4744949,
+                     "actual_size":  4744949,
+                     "expected_sha256":  "ec89daae74c4615b4770428b34822aa0bb7d3dc088e4be45bed02d8be6a42bc3",
+                     "actual_sha256":  "ec89daae74c4615b4770428b34822aa0bb7d3dc088e4be45bed02d8be6a42bc3",
+                     "source_sha256":  "2873efc3e3e4ea8bb31c166761ebf6c59aa454aa2b390d1f50fb297a1a366296",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/6ffhq8vxxcxhajv2smenba.r",
+                     "expected_size":  5242318,
+                     "actual_size":  5242318,
+                     "expected_sha256":  "8f1e44219c451af2d16ac7aa14b5c1fb98d693bbe07e5b3668ad601523c516f1",
+                     "actual_sha256":  "8f1e44219c451af2d16ac7aa14b5c1fb98d693bbe07e5b3668ad601523c516f1",
+                     "source_sha256":  "a6d16f6bf54574079699057abe500a394cd6d7f8cfef70c8a7ca9978ed07d5d6",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/f4izs5z5g3dowxewfbsww.r",
+                     "expected_size":  5236872,
+                     "actual_size":  5236872,
+                     "expected_sha256":  "1773f99f4a9861f6fa412622664192c158b461242bacfd4c5d83c21da6e5673f",
+                     "actual_sha256":  "1773f99f4a9861f6fa412622664192c158b461242bacfd4c5d83c21da6e5673f",
+                     "source_sha256":  "dfca7050aa65e6370ff22b2edb7005e28328d50b400b0854cd91032a8220cda1",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "jp_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/vrvljtvqpritdz11tc6eg.r",
+                     "expected_size":  4744960,
+                     "actual_size":  4744960,
+                     "expected_sha256":  "0114ad665f64052168c7e5a733179cb80976aafb86f6f520f130773dc4232fac",
+                     "actual_sha256":  "0114ad665f64052168c7e5a733179cb80976aafb86f6f520f130773dc4232fac",
+                     "source_sha256":  "d0a8b601a4ea6d59c04e288ae66be25de533e8c65b97ce9c7398fe6ff9a934b1",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_deblur",
+                     "relative_path":  ".res/default_package/BundleFiles/d3svzxgozq953wetzjanua.r",
+                     "expected_size":  5242352,
+                     "actual_size":  5242352,
+                     "expected_sha256":  "60f10aa4dc23b90a55f491265cb88e5ac5e4d814c23a3e975d1b0074dd151433",
+                     "actual_sha256":  "60f10aa4dc23b90a55f491265cb88e5ac5e4d814c23a3e975d1b0074dd151433",
+                     "source_sha256":  "c23df67d9b181202546daf11591b2da81093c68f7df7542be74fe678e4cb058b",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/s6ppge3l6q1q9htrof7qcq.r",
+                     "expected_size":  5236878,
+                     "actual_size":  5236878,
+                     "expected_sha256":  "c0db6b5c0d6ec9f1c481fe16980f4b8af2dd02670a83f014e812b27561cf3e36",
+                     "actual_sha256":  "c0db6b5c0d6ec9f1c481fe16980f4b8af2dd02670a83f014e812b27561cf3e36",
+                     "source_sha256":  "39250e20c44e5762a38e245c68d77dd3ff6aacc924bd20dee5cf08f4910372f5",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/tsn5bfvm7hx6csi1reyrya.r",
+                     "expected_size":  4744110,
+                     "actual_size":  4744110,
+                     "expected_sha256":  "c6119cc527651c413ebcf131a456189b3dd15e64426b5ddd4e85b17948e3f564",
+                     "actual_sha256":  "c6119cc527651c413ebcf131a456189b3dd15e64426b5ddd4e85b17948e3f564",
+                     "source_sha256":  "681deeda8931772643d7592812603d091bb78f315bb0a09780790efbe3bc878c",
+                     "state":  "OK"
+                 },
+                 {
+                     "module":  "tw_deblur",
+                     "relative_path":  "StreamingAssets/.res/default_package/wf4ksai7xalfafyxycu1g.r",
+                     "expected_size":  5242352,
+                     "actual_size":  5242352,
+                     "expected_sha256":  "5665f4e2012f8574e4a679fb777168a4550cc4d1b4354338633e2cb52a58874f",
+                     "actual_sha256":  "5665f4e2012f8574e4a679fb777168a4550cc4d1b4354338633e2cb52a58874f",
+                     "source_sha256":  "d887f1b7b3a1fcd73f412f7a9f443fa1dd580fad60977f2e1c958daf52d40e9a",
+                     "state":  "OK"
+                 }
+             ]
+}

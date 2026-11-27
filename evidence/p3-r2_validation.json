@@ -1,0 +1,54 @@
+{
+  "source": "D:\\data\\YostarGames\\AZUPRO_JP\\AzurPromiliaJP_Data\\.res\\raw_base_package\\BundleFiles\\z5xzl3cg6ao0ilpbzykexg.r",
+  "original_sha256": "71716a383a9e629fb67ff237fdf4e85640799bacfe5e49b51303eb009faf8e47",
+  "patched_sha256": "88fb661f9fcde60ac9d4e713b783f8c490b612ae5b424d0f96c29d243e6d3298",
+  "size": 133622104,
+  "crc32": "f4d54fb1",
+  "target": {
+    "table": "ui_decorate",
+    "id": 8589934848,
+    "key": 1727762,
+    "old_text": "确定",
+    "new_text": "确测"
+  },
+  "compensation": {
+    "key": 618807,
+    "body_offset": 87366317,
+    "file_offset": 87370437,
+    "length": 19,
+    "references": 0,
+    "old_text": "束缚 控制效果",
+    "new_text": "]ݡ⼚ 控制效果"
+  },
+  "language_rows": 470994,
+  "referenced_keys": 72397,
+  "unreferenced_ge4": 1660441,
+  "attempts": 249,
+  "changed_keys": [
+    618807,
+    1727762
+  ],
+  "checked_entries": 1733875,
+  "header_unchanged": true,
+  "index_unchanged": true,
+  "all_locations_unchanged": true,
+  "valid_utf8": true,
+  "byte_diff": {
+    "changed_bytes": 7,
+    "runs": [
+      [
+        87370437,
+        87370441
+      ],
+      [
+        133340023,
+        133340026
+      ]
+    ]
+  },
+  "deployed": false,
+  "limitations": [
+    "Zero language-table references does not establish zero references from other runtime consumers.",
+    "Visible UI location inferred from table name; human confirmation pending."
+  ]
+}

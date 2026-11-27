@@ -1,0 +1,118 @@
+{
+  "size": 133622104,
+  "count": 1733875,
+  "changed_keys": [
+    1727762
+  ],
+  "decode_errors": [],
+  "header_unchanged": true,
+  "body_diff": {
+    "changed_bytes": 6,
+    "runs": [
+      [
+        133335900,
+        133335906
+      ]
+    ]
+  },
+  "disk_diff": {
+    "changed_bytes": 6,
+    "runs": [
+      [
+        133340020,
+        133340026
+      ]
+    ]
+  },
+  "body_sha256": "7e5fcb4593b990ae9acf5e2080170cd3a23e64c21537949d31d00b8d3ef56f53",
+  "disk_sha256": "9e407efbf90b2b5bf9730704f598ec07b1076a0cd21968e71d01b1bd3bfbf0a8",
+  "original_sha256": "71716a383a9e629fb67ff237fdf4e85640799bacfe5e49b51303eb009faf8e47",
+  "text": "测试",
+  "selected": {
+    "language": "jp",
+    "table": "ui_decorate",
+    "id": 8589934848,
+    "key": 1727762,
+    "value": "确定",
+    "value_offset": 28590778
+  },
+  "new_text": "测试",
+  "sample": {
+    "count": 1733875,
+    "base": 4120,
+    "tested": 200,
+    "nonempty": 200,
+    "empty": 0,
+    "errors": 0,
+    "cjk": 21,
+    "samples": [
+      {
+        "key": 1512596,
+        "text": "新鮮な卵の大量買取"
+      },
+      {
+        "key": 1469696,
+        "text": "165.8|12.55|134.52"
+      },
+      {
+        "key": 757213,
+        "text": "62c982be-f1d5-4e75-8b8f-9ba00c42304a"
+      },
+      {
+        "key": 1514575,
+        "text": "モルフォーレのアクティブスキルを15回発動する"
+      },
+      {
+        "key": 1664626,
+        "text": "2枚の呪符が揃ったね。\nこれで門を開けられるよ。"
+      }
+    ]
+  },
+  "full": {
+    "count": 1733875,
+    "base": 4120,
+    "tested": 1733875,
+    "nonempty": 1733873,
+    "empty": 2,
+    "errors": 0,
+    "cjk": 170607,
+    "samples": [
+      {
+        "key": 1,
+        "text": "Assets/ResourcesAssets/Config/VString/vstring.bytes"
+      },
+      {
+        "key": 2,
+        "text": "FixedStringReserved_1"
+      },
+      {
+        "key": 3,
+        "text": "FixedStringReserved_2"
+      },
+      {
+        "key": 4,
+        "text": "FixedStringReserved_3"
+      },
+      {
+        "key": 5,
+        "text": "FixedStringReserved_4"
+      }
+    ]
+  },
+  "language_rows": 470994,
+  "negative_tests": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "source_unchanged": true,
+  "acceptance": {
+    "A-01": true,
+    "A-02": true,
+    "A-03": true,
+    "A-04": true,
+    "A-05": true,
+    "A-06": true
+  }
+}

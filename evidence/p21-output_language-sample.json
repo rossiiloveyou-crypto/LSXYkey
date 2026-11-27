@@ -1,0 +1,162 @@
+[
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337921263927808,
+    "key": 1665161,
+    "value": "迅岚",
+    "value_offset": 19374794
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337921263928064,
+    "key": 1665162,
+    "value": "全队风属性伤害提升<color=#EF903D>20%</color>。",
+    "value_offset": 19374806
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337921263928320,
+    "key": 1665162,
+    "value": "全队风属性伤害提升<color=#EF903D>20%</color>。",
+    "value_offset": 19374818
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337925558895104,
+    "key": 1665163,
+    "value": "燎锋",
+    "value_offset": 19374830
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337925558895360,
+    "key": 1665164,
+    "value": "全队火属性伤害提升<color=#EF903D>20%</color>。",
+    "value_offset": 19374842
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337925558895616,
+    "key": 1665164,
+    "value": "全队火属性伤害提升<color=#EF903D>20%</color>。",
+    "value_offset": 19374854
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337929853862400,
+    "key": 1665165,
+    "value": "破势",
+    "value_offset": 19374866
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337929853862656,
+    "key": 1665166,
+    "value": "全队架势破坏效率提升<color=#EF903D>30%</color>。",
+    "value_offset": 19374878
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337929853862912,
+    "key": 1665166,
+    "value": "全队架势破坏效率提升<color=#EF903D>30%</color>。",
+    "value_offset": 19374890
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337934148829696,
+    "key": 1665167,
+    "value": "极锐",
+    "value_offset": 19374902
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337934148829952,
+    "key": 1665168,
+    "value": "全队暴击率提升<color=#EF903D>15%</color>，暴击伤害提升<color=#EF903D>30%</color>。",
+    "value_offset": 19374914
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337934148830208,
+    "key": 1665168,
+    "value": "全队暴击率提升<color=#EF903D>15%</color>，暴击伤害提升<color=#EF903D>30%</color>。",
+    "value_offset": 19374926
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337938443796992,
+    "key": 1665169,
+    "value": "锐进",
+    "value_offset": 19374938
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337938443797248,
+    "key": 1665170,
+    "value": "当前主控角色造成暴击伤害时，自身普攻和重击伤害提升<color=#EF903D>5%</color>，至多可叠<color=#EF903D>5</color>层，持续<color=#EF903D>15</color>秒。",
+    "value_offset": 19374950
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337938443797504,
+    "key": 1665170,
+    "value": "当前主控角色造成暴击伤害时，自身普攻和重击伤害提升<color=#EF903D>5%</color>，至多可叠<color=#EF903D>5</color>层，持续<color=#EF903D>15</color>秒。",
+    "value_offset": 19374962
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337942738764288,
+    "key": 1665171,
+    "value": "同调",
+    "value_offset": 19374974
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337942738764544,
+    "key": 1665172,
+    "value": "获得印记后，全队伤害提升<color=#EF903D>8%</color>，至多可叠加<color=#EF903D>3</color>层，持续<color=#EF903D>24</color>秒。",
+    "value_offset": 19374986
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337942738764800,
+    "key": 1665172,
+    "value": "获得印记后，全队伤害提升<color=#EF903D>8%</color>，至多可叠加<color=#EF903D>3</color>层，持续<color=#EF903D>24</color>秒。",
+    "value_offset": 19374998
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337947033731584,
+    "key": 1665173,
+    "value": "共鸣",
+    "value_offset": 19375010
+  },
+  {
+    "language": "jp",
+    "table": "abbys_buff",
+    "id": 4337947033731840,
+    "key": 1665174,
+    "value": "施放奇波特技后，全队获得星决蓄能<color=#EF903D>5点</color>。",
+    "value_offset": 19375022
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "sample": {
+    "count": 1733875,
+    "base": 4120,
+    "tested": 200,
+    "nonempty": 200,
+    "empty": 0,
+    "errors": 0,
+    "cjk": 21,
+    "samples": [
+      {
+        "key": 1512596,
+        "text": "新鮮な卵の大量買取"
+      },
+      {
+        "key": 1469696,
+        "text": "165.8|12.55|134.52"
+      },
+      {
+        "key": 757213,
+        "text": "62c982be-f1d5-4e75-8b8f-9ba00c42304a"
+      },
+      {
+        "key": 1514575,
+        "text": "モルフォーレのアクティブスキルを15回発動する"
+      },
+      {
+        "key": 1664626,
+        "text": "2枚の呪符が揃ったね。\nこれで門を開けられるよ。"
+      }
+    ]
+  },
+  "full": {
+    "count": 1733875,
+    "base": 4120,
+    "tested": 1733875,
+    "nonempty": 1733873,
+    "empty": 2,
+    "errors": 0,
+    "cjk": 170607,
+    "samples": [
+      {
+        "key": 1,
+        "text": "Assets/ResourcesAssets/Config/VString/vstring.bytes"
+      },
+      {
+        "key": 2,
+        "text": "FixedStringReserved_1"
+      },
+      {
+        "key": 3,
+        "text": "FixedStringReserved_2"
+      },
+      {
+        "key": 4,
+        "text": "FixedStringReserved_3"
+      },
+      {
+        "key": 5,
+        "text": "FixedStringReserved_4"
+      }
+    ]
+  }
+}

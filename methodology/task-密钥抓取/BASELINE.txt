@@ -1,0 +1,14 @@
+# task-密钥抓取/BASELINE.txt
+# 一行一个 key=value。# 开头为注释。值里不许有空格。
+# 本任务无 git 仓库、无单测框架，字段按本任务口径定义（见下），口径已写进 cmd。
+# head  = 这组数字对应的「游戏资源版本 + payload 版本」快照标识（等价于提交号）
+# node  = 环境指纹（Python / UnityPy / frida 版本）
+# suites= payload 完整性校验通过的文件数（主判据，只许增不许减）
+# cases = 原版冷备文件数（次判据，只许增不许减）
+head=game-res-3219598+payload-v5
+node=py3.14.10+UnityPy1.25.4+frida17.28.0
+recorded=2026-11-27T15:03:18+08:00
+cmd=py+verify_payload.ps1+%28payload%29+and+backup_originals.ps1+%28originals%29
+suites=29
+cases=11
+exit=0
